@@ -1,0 +1,228 @@
+:root {
+            --primary-blue: #1D3CB9;
+            --secondary-blue: #2543BA;
+            --light-blue: #1F84DA;
+            --dark-blue: #1577CA;
+            --white: #FFFFFF;
+            --black: #000000;
+            --radius-sm: 20px;
+            --radius-md: 25px;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat Alternates', sans-serif;
+            line-height: 1.6;
+            color: var(--black);
+            background-color: #003d99;
+        }
+
+       
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Header */
+        .register-header {
+            text-align: center;
+            padding: 3rem 0;
+        }
+
+        .register-header h1 {
+            font-size: 2.8rem;
+            background: white;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 1rem;
+            
+        }
+
+        .register-header p {
+            font-size: 1.2rem;
+            color: white;
+            max-width: 700px;
+            margin: 0 auto;
+            
+        }
+
+        /* Formulário */
+        .register-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem 0 5rem;
+        }
+
+        .register-card {
+            background: var(--white);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 500px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(31, 132, 218, 0.2);
+            box-shadow: 0 0 10px #ffffff60, 0 0 20px #ffffff60, 0 0 10px #ffffff60;
+        }
+
+        .register-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(31, 132, 218, 0.2);
+            box-shadow: 0 0 10px #ffffff60, 0 0 20px #ffffff60, 0 0 10px #ffffff60;
+        }
+
+        /* Formulário */
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid rgba(31, 132, 218, 0.3);
+            border-radius: var(--radius-sm);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--light-blue);
+            box-shadow: 0 0 10px rgba(31, 132, 218, 0.8);
+        }
+
+        .input-icon {
+            position: relative;
+        }
+
+        .input-icon i {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--light-blue);
+        }
+
+        /* Botão */
+        .btn-register {
+            display: inline-block;
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, var(--primary-blue), var(--light-blue));
+            color: var(--white);
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-register:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(31, 132, 218, 0.4);
+        }
+
+        /* Progresso */
+        .progress-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .progress-steps::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background-color: rgba(31, 132, 218, 0.3);
+            z-index: 0;
+        }
+
+        .step {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background-color: var(--white);
+            border: 2px solid rgba(31, 132, 218, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .step.active {
+            background-color: var(--light-blue);
+            color: var(--white);
+            border-color: var(--light-blue);
+        }
+
+        .step.completed {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        /* Sucesso */
+        .success-message {
+            display: none;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .success-message i {
+            font-size: 4rem;
+            color: #4CAF50;
+            margin-bottom: 1rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .register-header h1 {
+                font-size: 2rem;
+            }
+            
+            .register-header p {
+                font-size: 1rem;
+            }
+            
+          
+        }
+
+        /* Animações */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(calc(100vh + 20px)) rotate(360deg); }
+        }

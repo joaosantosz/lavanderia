@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavanderia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <!-- Adicione isso no <head> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="https://www.dropbox.com/scl/fi/7whto8pv6klinnudsuh0y/LogoLavanderia-1.png?rlkey=z27kbxnocromvenebltgwwj4o&raw=1" type="image/png">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;700&family=Mooli:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo/index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-bg"></div>
+        <div class="header-overlay"></div>
+       
+        <nav class="navbar">
+            <img src="imagens/logo4k.png" alt="Logo Lavanderia" class="logo">
+            
+            <!-- Botão do menu hambúrguer (visível apenas no mobile) -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Overlay para fechar o menu -->
+            <div class="nav-overlay" id="navOverlay"></div>
+            
+            <!-- Menu de navegação -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#localizacoes">Localizações</a></li>
+                <li><a href="#cadastro">Cadastro</a></li>
+                <li><a href="cadastro.html" class="btn btn-secundaria">Cadastrar</a></li>
+            </ul>
+        </nav>
+       
+        <div class="header-content" id="home">
+            <div class="header-text">
+                <h1 class="header-title">Lavagem com Qualidade e Praticidade</h1>
+                <p class="header-subtitle">Sua roupa limpa, cheirosa e pronta no tempo certo</p>
+                <a href="cadastro.html" class="btn btn-primary">Cadastre-se</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Serviços -->
+    <section class="services" id="servicos">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+           
+            <div class="services-container">
+                <div class="service-card">
+                    <h3>Serviços</h3>
+                    <ul>
+                        <li>Autosserviço fácil e rápido</li>
+                        <li>Ambiente seguro e monitorado 24h</li>
+                        <li>Roupas limpas em menos de 1h</li>
+                        <li>Aberta todos os dias</li>
+                        <li>Preços acessíveis e justos</li>
+                        <li>Local mais próximo de você</li>
+                    </ul>
+                </div>
+               
+                <div class="service-card">
+                    <h3>Plano Mensal</h3>
+                    <ul>
+                        <li>Até 8 lavagens por mês (1-2 por semana)</li>
+                        <li>Secagem inclusa</li>
+                        <li>10% de desconto em lavagens extras</li>
+                        <li>Cupons promocionais todo mês</li>
+                        <li>Preços acessíveis e justos</li>
+                        <li>Prioridade em horários movimentados</li>
+                    </ul>
+                </div>
+               
+                <div class="service-card">
+                    <h3>Plano Anual</h3>
+                    <ul>
+                        <li>Até 96 lavagens por ano</li>
+                        <li>Secagem inclusa</li>
+                        <li>1 lavagem extra grátis a cada mês</li>
+                        <li>15% de desconto em serviços adicionais</li>
+                        <li>Acesso antecipado a promoções</li>
+                        <li>Brinde especial de boas-vindas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="how-it-works" id="como-funciona">
+        <div class="container">
+            <h2 class="section-title2">Um novo jeito de lavar roupa</h2>
+           
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; color: rgb(255, 255, 255); font-weight: 700;">
+                Chega de depender do clima ou da sua máquina quebrar em casa. Aqui, você lava e seca tudo com eficiência em menos de uma hora. E o melhor: pagando pouco e com total liberdade.
+            </p>
+           
+            <div class="steps-container">
+                <div class="step">
+                    <div style="color:white;" class="step-icon">1</div>
+                    <h3 style="color: white;">Cadastre-se</h3>
+                    <p style="color: white;">Faça seu cadastro gratuito e comece a usar nossos serviços</p>
+                </div>
+               
+                <div class="step">
+                    <div style="color:white;" class="step-icon">2</div>
+                    <h3 style="color:white;">Escolha o Plano</h3>
+                    <p style="color:white;">Selecione o plano que melhor atende suas necessidades</p>
+                </div>
+               
+                <div class="step">
+                    <div style="color:white;" class="step-icon">3</div>
+                    <h3 style="color:white;">Lave e Seque</h3>
+                    <p style="color:white;">Use nossas máquinas modernas e eficientes</p>
+                </div>
+               
+                <div class="step">
+                    <div style="color:white;" class="step-icon">4</div>
+                    <h3 style="color:white;">Retire suas Roupas</h3>
+                    <p style="color:white;">Em menos de 1h suas roupas estarão limpas e secas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cadastro e Promoções -->
+    <section class="promotions" id="cadastro">
+        <div class="container">
+            <h2 class="section-title">Cadastro e Promoções</h2>
+           
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <p style="color: var(--light-blue); font-weight: 700; margin-bottom: 2rem;">
+                    Faça seu cadastro e ganhe benefícios! Cadastre-se gratuitamente e comece a receber cupons de desconto, promoções exclusivas e novidades da nossa lavanderia. É rápido, seguro e vale a pena!
+                </p>
+               
+                <a href="cadastro.html" class="btn btn-primary">Cadastre-se Agora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localizações -->
+    <section class="locations" id="localizacoes">
+        <div class="container">
+            <h2 class="section-title">Nossas lojas</h2>
+           
+            <div class="map-container">
+            <iframe
+                class="map-image"
+                src="https://www.youtube.com/embed/ZHR8cK5GSJE?autoplay=1&mute=1&loop=1&playlist=ZHR8cK5GSJE&controls=0&rel=0&modestbranding=1"
+                title="Mapa de localizações"
+                frameborder="0"
+                allow="autoplay; encrypted-media"
+                style="height: 300px;"
+                allowfullscreen>
+            </iframe>
+
+                <div class="location-info">
+                    <div class="location-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Ambientes limpos, seguros e bem localizados.</span>
+                        </div>
+                       
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Fácil de usar: chegou, lavou, secou e pronto!</span>
+                        </div>
+                       
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Temos unidades mais perto de você!</span>
+                        </div>
+                       
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Estamos presentes em várias regiões do país.</span>
+                        </div>
+                       
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Todas as unidades são automatizadas e de autosserviço.</span>
+                        </div>
+                       
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span>Mesma qualidade e praticidade em qualquer unidade.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos -->
+    <section class="plans" id="planos">
+        <div class="container">
+            <h2 class="section-title">Nossos Planos</h2>
+           
+            <div class="plans-container">
+                <div class="plan-card">
+                    <h3 class="plan-title">Plano Básico</h3>
+                    <div class="plan-price">R$ 49,90/mês</div>
+                    <ul class="plan-features">
+                        <li>4 lavagens por mês</li>
+                        <li>Secagem inclusa</li>
+                        <li>5% de desconto em lavagens extras</li>
+                        <li>Acesso às unidades</li>
+                    </ul>
+                    <a href="cadastro.html" class="btn btn-primary">Assinar</a>
+                </div>
+               
+                <div class="plan-card featured">
+                    <h3 class="plan-title">Plano Mensal</h3>
+                    <div class="plan-price">R$ 89,90/mês</div>
+                    <ul class="plan-features">
+                        <li>8 lavagens por mês</li>
+                        <li>Secagem inclusa</li>
+                        <li>10% de desconto em lavagens extras</li>
+                        <li>Cupons mensais</li>
+                        <li>Prioridade em horários</li>
+                    </ul>
+                    <a href="cadastro.html" class="btn">Assinar</a>
+                </div>
+               
+                <div class="plan-card">
+                    <h3 class="plan-title">Plano Anual</h3>
+                    <div class="plan-price">R$ 899,90/ano</div>
+                    <ul class="plan-features">
+                        <li>96 lavagens por ano</li>
+                        <li>Secagem inclusa</li>
+                        <li>1 lavagem extra grátis/mês</li>
+                        <li>15% de desconto em extras</li>
+                        <li>Acesso antecipado a promoções</li>
+                        <li>Brinde de boas-vindas</li>
+                    </ul>
+                    <a href="cadastro.html" class="btn btn-primary">Assinar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="dashboard-footer">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/joaog_rsantos/"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p>© 2025 Lavanderia - Todos os direitos reservados</p>
+            <p style="margin-top: 0.5rem; font-size: 0.8rem;">
+                <a href="#" style="color: var(--light-blue); text-decoration: none;">Termos de Uso</a> | 
+                <a href="#" style="color: var(--light-blue); text-decoration: none;">Política de Privacidade</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Função para alternar o menu hambúrguer
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            const navOverlay = document.getElementById('navOverlay');
+            const menuToggle = document.getElementById('menuToggle');
+            
+            navLinks.classList.toggle('active');
+            navOverlay.classList.toggle('active');
+            
+            // Alternar ícone do hambúrguer para "X"
+            if (navLinks.classList.contains('active')) {
+                menuToggle.innerHTML = '<i class="fas fa-times"></i>';
+                document.body.style.overflow = 'hidden'; // Impede scroll quando menu está aberto
+            } else {
+                menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                document.body.style.overflow = 'auto'; // Restaura scroll
+            }
+        }
+
+        // Fechar menu ao clicar em um link
+        function closeMenu() {
+            const navLinks = document.getElementById('navLinks');
+            const navOverlay = document.getElementById('navOverlay');
+            const menuToggle = document.getElementById('menuToggle');
+            
+            navLinks.classList.remove('active');
+            navOverlay.classList.remove('active');
+            menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Scroll suave para as seções
+        function smoothScroll(targetId) {
+            const targetSection = document.getElementById(targetId);
+            if (targetSection) {
+                window.scrollTo({
+                    top: targetSection.offsetTop - 80, // Ajuste para o header fixo
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Ativar seção atual no menu
+        function setActiveSection() {
+            const sections = document.querySelectorAll('section[id], header[id]');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let currentSectionId = '';
+            const scrollPosition = window.scrollY + 100;
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    currentSectionId = section.id;
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active-section');
+                const href = link.getAttribute('href');
+                if (href === `#${currentSectionId}` || 
+                    (currentSectionId === 'home' && href === '#home')) {
+                    link.classList.add('active-section');
+                }
+            });
+        }
+
+        // Event Listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menuToggle');
+            const navOverlay = document.getElementById('navOverlay');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            // Menu toggle
+            menuToggle.addEventListener('click', toggleMenu);
+            
+            // Fechar menu ao clicar no overlay
+            navOverlay.addEventListener('click', closeMenu);
+            
+            // Fechar menu e fazer scroll suave ao clicar em um link
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    
+                    // Se for um link interno (#), fazer scroll suave
+                    if (href.startsWith('#')) {
+                        e.preventDefault();
+                        const targetId = href.substring(1);
+                        
+                        // Fechar menu se estiver no mobile
+                        if (window.innerWidth <= 768) {
+                            closeMenu();
+                        }
+                        
+                        // Scroll suave
+                        smoothScroll(targetId);
+                    }
+                });
+            });
+            
+            // Ativar seção atual no scroll
+            window.addEventListener('scroll', setActiveSection);
+            
+            // Fechar menu ao redimensionar a tela para desktop
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    closeMenu();
+                }
+            });
+            
+            // Ativar seção inicial
+            setActiveSection();
+        });
+    </script>
+</body>
+</html>
